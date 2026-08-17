@@ -1,0 +1,24 @@
+# ---- 坦克大战 GitHub 上传排除规则 ----
+
+# 免安装版成品（如需分发请放 Releases 附件，不进仓库）
+/internal/
+/_internal/
+/坦克大战.exe
+/TankBattle.exe
+/dist/
+
+# 源码版依赖库（平台绑定、体积大，不纳入版本管理）
+/pylib/
+
+# Python 缓存与临时文件
+__pycache__/
+*.pyc
+.tmp/
+.tmp2/
+
+# 运行记录
+best_score.txt
+
+# 其他
+*.spec
+build/
